@@ -1,0 +1,52 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data directories and files
+data/
+*.owl
+*.json
+*.conll
+*.jsonl
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# VS Code settings
+.vscode/
+*.code-workspace
+
+# Environment variables
+.env
+
+# Operating System
+.DS_Store
+Thumbs.db
+
+# Logs and databases
+*.log
+*.sqlite
+
+# Generated files
+kg_visualization.png
+*.png
+*.jpg
+*.jpeg
+*.pdf
+
+# Keep these files (add ! before the path)
+!requirements.txt
+!README.md
+!LICENSE
